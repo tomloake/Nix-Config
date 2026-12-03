@@ -50,6 +50,7 @@
       "ferdium"
       "ghostty"
       "google-chrome"
+      "obsidian"
       "spotify"
       "visual-studio-code"
     ];
