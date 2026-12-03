@@ -47,6 +47,7 @@
       "claude"
       "claude-code@latest"
       "docker-desktop"
+      "elgato-stream-deck"
       "ferdium"
       "ghostty"
       "google-chrome"
