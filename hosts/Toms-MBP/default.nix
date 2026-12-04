@@ -17,7 +17,7 @@
   };
 
   mine.desktop = {
-    aerospace.enable = true;
+    aerospace.enable = false;
     betterdisplay.enable = true;
     dock.enable = false;
     raycast.enable = true;
